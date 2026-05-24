@@ -1,0 +1,792 @@
+[
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7Fj2FrQWTTn21CvKg3dBy1"
+      },
+      "href": "https://api.spotify.com/v1/albums/7Fj2FrQWTTn21CvKg3dBy1",
+      "id": "7Fj2FrQWTTn21CvKg3dBy1",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2738806fd4d02e06330ee7f170c"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e028806fd4d02e06330ee7f170c"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048518806fd4d02e06330ee7f170c"
+        }
+      ],
+      "is_playable": true,
+      "name": "טן טן טן",
+      "release_date": "2019-06-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:7Fj2FrQWTTn21CvKg3dBy1"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 174183,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5841925466"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5FGZ7S2rqgXeqkPR2jyO1R"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5FGZ7S2rqgXeqkPR2jyO1R",
+    "id": "5FGZ7S2rqgXeqkPR2jyO1R",
+    "is_local": false,
+    "is_playable": true,
+    "name": "טן טן טן",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5FGZ7S2rqgXeqkPR2jyO1R"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1dSEjL1UB3P6Nvm0ou9SFt"
+      },
+      "href": "https://api.spotify.com/v1/albums/1dSEjL1UB3P6Nvm0ou9SFt",
+      "id": "1dSEjL1UB3P6Nvm0ou9SFt",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273da7953cfda462e0b4d45a5de"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02da7953cfda462e0b4d45a5de"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851da7953cfda462e0b4d45a5de"
+        }
+      ],
+      "is_playable": true,
+      "name": "המצב של היום",
+      "release_date": "2019-06-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:1dSEjL1UB3P6Nvm0ou9SFt"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 207617,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5841925464"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2dpe4tyuC0d9ofnOlCMFpC"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2dpe4tyuC0d9ofnOlCMFpC",
+    "id": "2dpe4tyuC0d9ofnOlCMFpC",
+    "is_local": false,
+    "is_playable": true,
+    "name": "המצב של היום",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:2dpe4tyuC0d9ofnOlCMFpC"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/4NM8k4KWXa467I4iSiKxpg"
+      },
+      "href": "https://api.spotify.com/v1/albums/4NM8k4KWXa467I4iSiKxpg",
+      "id": "4NM8k4KWXa467I4iSiKxpg",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273b8afd86b9783983d8ad31f2f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02b8afd86b9783983d8ad31f2f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851b8afd86b9783983d8ad31f2f"
+        }
+      ],
+      "is_playable": true,
+      "name": "שעתיים",
+      "release_date": "2023-05-25",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:4NM8k4KWXa467I4iSiKxpg"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 163794,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842341537"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0tqldrIhaskYRImTDWzf46"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0tqldrIhaskYRImTDWzf46",
+    "id": "0tqldrIhaskYRImTDWzf46",
+    "is_local": false,
+    "is_playable": true,
+    "name": "שעתיים",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0tqldrIhaskYRImTDWzf46"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/22wKwM442VIKLp1p5YPmdO"
+          },
+          "href": "https://api.spotify.com/v1/artists/22wKwM442VIKLp1p5YPmdO",
+          "id": "22wKwM442VIKLp1p5YPmdO",
+          "name": "Tzaguy Boy",
+          "type": "artist",
+          "uri": "spotify:artist:22wKwM442VIKLp1p5YPmdO"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7EZGGQ3DE1tGjoIG7JRUgX"
+      },
+      "href": "https://api.spotify.com/v1/albums/7EZGGQ3DE1tGjoIG7JRUgX",
+      "id": "7EZGGQ3DE1tGjoIG7JRUgX",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27390cabe487516fd48e1422cde"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0290cabe487516fd48e1422cde"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485190cabe487516fd48e1422cde"
+        }
+      ],
+      "is_playable": true,
+      "name": "ככה זה",
+      "release_date": "2025-06-12",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:7EZGGQ3DE1tGjoIG7JRUgX"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/22wKwM442VIKLp1p5YPmdO"
+        },
+        "href": "https://api.spotify.com/v1/artists/22wKwM442VIKLp1p5YPmdO",
+        "id": "22wKwM442VIKLp1p5YPmdO",
+        "name": "Tzaguy Boy",
+        "type": "artist",
+        "uri": "spotify:artist:22wKwM442VIKLp1p5YPmdO"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 164852,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842553469"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1Mng0w0rU3YCbKIUvWBt66"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1Mng0w0rU3YCbKIUvWBt66",
+    "id": "1Mng0w0rU3YCbKIUvWBt66",
+    "is_local": false,
+    "is_playable": true,
+    "name": "ככה זה",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1Mng0w0rU3YCbKIUvWBt66"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0nQC0LcumPXSRpN76dLrBy"
+      },
+      "href": "https://api.spotify.com/v1/albums/0nQC0LcumPXSRpN76dLrBy",
+      "id": "0nQC0LcumPXSRpN76dLrBy",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273feb27bec382e6959e8986689"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02feb27bec382e6959e8986689"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851feb27bec382e6959e8986689"
+        }
+      ],
+      "is_playable": true,
+      "name": "עושים ת'בלאגן",
+      "release_date": "2019-06-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:0nQC0LcumPXSRpN76dLrBy"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 182949,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5841925462"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/01ztiqwdbVTTd8l4JwTpr9"
+    },
+    "href": "https://api.spotify.com/v1/tracks/01ztiqwdbVTTd8l4JwTpr9",
+    "id": "01ztiqwdbVTTd8l4JwTpr9",
+    "is_local": false,
+    "is_playable": true,
+    "name": "עושים ת'בלאגן",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:01ztiqwdbVTTd8l4JwTpr9"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/2O2ZkbYjKLji6CkRqw31FM"
+      },
+      "href": "https://api.spotify.com/v1/albums/2O2ZkbYjKLji6CkRqw31FM",
+      "id": "2O2ZkbYjKLji6CkRqw31FM",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2735cf515f2b9336e6a489ee50d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e025cf515f2b9336e6a489ee50d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048515cf515f2b9336e6a489ee50d"
+        }
+      ],
+      "is_playable": true,
+      "name": "היי גייאל",
+      "release_date": "2019-06-08",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:2O2ZkbYjKLji6CkRqw31FM"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1mpXjo0BkIxw16Mq4Uy1Jo"
+        },
+        "href": "https://api.spotify.com/v1/artists/1mpXjo0BkIxw16Mq4Uy1Jo",
+        "id": "1mpXjo0BkIxw16Mq4Uy1Jo",
+        "name": "שאנטי",
+        "type": "artist",
+        "uri": "spotify:artist:1mpXjo0BkIxw16Mq4Uy1Jo"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 184370,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5841925463"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5ta3lDTbDDHFKhghYkos6d"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5ta3lDTbDDHFKhghYkos6d",
+    "id": "5ta3lDTbDDHFKhghYkos6d",
+    "is_local": false,
+    "is_playable": true,
+    "name": "היי גייאל",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:5ta3lDTbDDHFKhghYkos6d"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/65TJrSusRp8vWKFLxjTQe8"
+      },
+      "href": "https://api.spotify.com/v1/albums/65TJrSusRp8vWKFLxjTQe8",
+      "id": "65TJrSusRp8vWKFLxjTQe8",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ecb6e7ea940136bde2efdce8"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ecb6e7ea940136bde2efdce8"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ecb6e7ea940136bde2efdce8"
+        }
+      ],
+      "is_playable": true,
+      "name": "אין קאט",
+      "release_date": "2025-05-20",
+      "release_date_precision": "day",
+      "total_tracks": 3,
+      "type": "album",
+      "uri": "spotify:album:65TJrSusRp8vWKFLxjTQe8"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 193163,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842552988"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/6xpecK2iuZhqRlEv4fe5T0"
+    },
+    "href": "https://api.spotify.com/v1/tracks/6xpecK2iuZhqRlEv4fe5T0",
+    "id": "6xpecK2iuZhqRlEv4fe5T0",
+    "is_local": false,
+    "is_playable": true,
+    "name": "תבואי לאט",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:6xpecK2iuZhqRlEv4fe5T0"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/59yO0tVtq98wHzQwXDlx5C"
+      },
+      "href": "https://api.spotify.com/v1/albums/59yO0tVtq98wHzQwXDlx5C",
+      "id": "59yO0tVtq98wHzQwXDlx5C",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f64475165df53f0773a838b2"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f64475165df53f0773a838b2"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f64475165df53f0773a838b2"
+        }
+      ],
+      "is_playable": true,
+      "name": "מחפשת אהבה",
+      "release_date": "2023-02-14",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:59yO0tVtq98wHzQwXDlx5C"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 147900,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842340266"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0BTWs52yN9yFn58JRlxIbY"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0BTWs52yN9yFn58JRlxIbY",
+    "id": "0BTWs52yN9yFn58JRlxIbY",
+    "is_local": false,
+    "is_playable": true,
+    "name": "מחפשת אהבה",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0BTWs52yN9yFn58JRlxIbY"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/50LuFN70wzpmrfJQEiPd9V"
+      },
+      "href": "https://api.spotify.com/v1/albums/50LuFN70wzpmrfJQEiPd9V",
+      "id": "50LuFN70wzpmrfJQEiPd9V",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e7e1867116d9f8892c60d44a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e7e1867116d9f8892c60d44a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e7e1867116d9f8892c60d44a"
+        }
+      ],
+      "is_playable": true,
+      "name": "מוזיקה שחורה",
+      "release_date": "2021-03-28",
+      "release_date_precision": "day",
+      "total_tracks": 11,
+      "type": "album",
+      "uri": "spotify:album:50LuFN70wzpmrfJQEiPd9V"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 271000,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842132224"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/68wjbLyOqFKreAfCQKblGO"
+    },
+    "href": "https://api.spotify.com/v1/tracks/68wjbLyOqFKreAfCQKblGO",
+    "id": "68wjbLyOqFKreAfCQKblGO",
+    "is_local": false,
+    "is_playable": true,
+    "name": "נמאס מבולשיט",
+    "track_number": 2,
+    "type": "track",
+    "uri": "spotify:track:68wjbLyOqFKreAfCQKblGO"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+          },
+          "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+          "id": "517NByhwSiSisC8rQZlcIv",
+          "name": "אופק אדנק",
+          "type": "artist",
+          "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/50LuFN70wzpmrfJQEiPd9V"
+      },
+      "href": "https://api.spotify.com/v1/albums/50LuFN70wzpmrfJQEiPd9V",
+      "id": "50LuFN70wzpmrfJQEiPd9V",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e7e1867116d9f8892c60d44a"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e7e1867116d9f8892c60d44a"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e7e1867116d9f8892c60d44a"
+        }
+      ],
+      "is_playable": true,
+      "name": "מוזיקה שחורה",
+      "release_date": "2021-03-28",
+      "release_date_precision": "day",
+      "total_tracks": 11,
+      "type": "album",
+      "uri": "spotify:album:50LuFN70wzpmrfJQEiPd9V"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/517NByhwSiSisC8rQZlcIv"
+        },
+        "href": "https://api.spotify.com/v1/artists/517NByhwSiSisC8rQZlcIv",
+        "id": "517NByhwSiSisC8rQZlcIv",
+        "name": "אופק אדנק",
+        "type": "artist",
+        "uri": "spotify:artist:517NByhwSiSisC8rQZlcIv"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6NLhu07XXPdpGxMXJl76Ow"
+        },
+        "href": "https://api.spotify.com/v1/artists/6NLhu07XXPdpGxMXJl76Ow",
+        "id": "6NLhu07XXPdpGxMXJl76Ow",
+        "name": "אברהם איילאו",
+        "type": "artist",
+        "uri": "spotify:artist:6NLhu07XXPdpGxMXJl76Ow"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 174558,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "il5842132455"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0JloRy3WV4rGq67ZAcJeXg"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0JloRy3WV4rGq67ZAcJeXg",
+    "id": "0JloRy3WV4rGq67ZAcJeXg",
+    "is_local": false,
+    "is_playable": true,
+    "name": "ג'י פאנק בסגנון חבש",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:0JloRy3WV4rGq67ZAcJeXg"
+  }
+]

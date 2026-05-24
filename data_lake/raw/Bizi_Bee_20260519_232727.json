@@ -1,0 +1,772 @@
+[
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/64ZRrWNVF0YbT4biaPMXBt"
+          },
+          "href": "https://api.spotify.com/v1/artists/64ZRrWNVF0YbT4biaPMXBt",
+          "id": "64ZRrWNVF0YbT4biaPMXBt",
+          "name": "BAZZI B",
+          "type": "artist",
+          "uri": "spotify:artist:64ZRrWNVF0YbT4biaPMXBt"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/7naRAJLXBmN0qP9RgHrRnF"
+      },
+      "href": "https://api.spotify.com/v1/albums/7naRAJLXBmN0qP9RgHrRnF",
+      "id": "7naRAJLXBmN0qP9RgHrRnF",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273cf381e9c61041194e11ec80f"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02cf381e9c61041194e11ec80f"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851cf381e9c61041194e11ec80f"
+        }
+      ],
+      "is_playable": true,
+      "name": "נוסטל-G-",
+      "release_date": "2026-03-29",
+      "release_date_precision": "day",
+      "total_tracks": 15,
+      "type": "album",
+      "uri": "spotify:album:7naRAJLXBmN0qP9RgHrRnF"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/64ZRrWNVF0YbT4biaPMXBt"
+        },
+        "href": "https://api.spotify.com/v1/artists/64ZRrWNVF0YbT4biaPMXBt",
+        "id": "64ZRrWNVF0YbT4biaPMXBt",
+        "name": "BAZZI B",
+        "type": "artist",
+        "uri": "spotify:artist:64ZRrWNVF0YbT4biaPMXBt"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 213832,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "IL5842449348"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/2qzuaxy2ddw3M4lAmizsmn"
+    },
+    "href": "https://api.spotify.com/v1/tracks/2qzuaxy2ddw3M4lAmizsmn",
+    "id": "2qzuaxy2ddw3M4lAmizsmn",
+    "is_local": false,
+    "is_playable": true,
+    "name": "יום אחד",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:2qzuaxy2ddw3M4lAmizsmn"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+          },
+          "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+          "id": "1z14BkmVmnaAEFLUe0VeRc",
+          "name": "Bumble Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1yDmfWrbaUolV0YTKqMyH4"
+      },
+      "href": "https://api.spotify.com/v1/albums/1yDmfWrbaUolV0YTKqMyH4",
+      "id": "1yDmfWrbaUolV0YTKqMyH4",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ac1d76ea86ce1d9d2a7b9404"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ac1d76ea86ce1d9d2a7b9404"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ac1d76ea86ce1d9d2a7b9404"
+        }
+      ],
+      "is_playable": true,
+      "name": "BeezyNOVA: Side Effects",
+      "release_date": "2017-05-10",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:1yDmfWrbaUolV0YTKqMyH4"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+        },
+        "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+        "id": "1z14BkmVmnaAEFLUe0VeRc",
+        "name": "Bumble Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 171920,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "SMRUS0043280"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4dOs0vAkpkBpc2lYg7BD3A"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4dOs0vAkpkBpc2lYg7BD3A",
+    "id": "4dOs0vAkpkBpc2lYg7BD3A",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Честный",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:4dOs0vAkpkBpc2lYg7BD3A"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+          },
+          "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+          "id": "1z14BkmVmnaAEFLUe0VeRc",
+          "name": "Bumble Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/1yDmfWrbaUolV0YTKqMyH4"
+      },
+      "href": "https://api.spotify.com/v1/albums/1yDmfWrbaUolV0YTKqMyH4",
+      "id": "1yDmfWrbaUolV0YTKqMyH4",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ac1d76ea86ce1d9d2a7b9404"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ac1d76ea86ce1d9d2a7b9404"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ac1d76ea86ce1d9d2a7b9404"
+        }
+      ],
+      "is_playable": true,
+      "name": "BeezyNOVA: Side Effects",
+      "release_date": "2017-05-10",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:1yDmfWrbaUolV0YTKqMyH4"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+        },
+        "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+        "id": "1z14BkmVmnaAEFLUe0VeRc",
+        "name": "Bumble Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 206951,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "SMRUS0043278"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3RlWBKbkxjbZsdCsZKLmqT"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3RlWBKbkxjbZsdCsZKLmqT",
+    "id": "3RlWBKbkxjbZsdCsZKLmqT",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Смех из Inst***am 2",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:3RlWBKbkxjbZsdCsZKLmqT"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/511F9pvkld6lrqNALBz2r1"
+          },
+          "href": "https://api.spotify.com/v1/artists/511F9pvkld6lrqNALBz2r1",
+          "id": "511F9pvkld6lrqNALBz2r1",
+          "name": "Skore Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:511F9pvkld6lrqNALBz2r1"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/0i15st7H9UbXbo0bcWxFlP"
+      },
+      "href": "https://api.spotify.com/v1/albums/0i15st7H9UbXbo0bcWxFlP",
+      "id": "0i15st7H9UbXbo0bcWxFlP",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273f1fabd94f76fe0eddf71185d"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02f1fabd94f76fe0eddf71185d"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851f1fabd94f76fe0eddf71185d"
+        }
+      ],
+      "is_playable": true,
+      "name": "Beef With The Mali’s",
+      "release_date": "2021-06-04",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:0i15st7H9UbXbo0bcWxFlP"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/511F9pvkld6lrqNALBz2r1"
+        },
+        "href": "https://api.spotify.com/v1/artists/511F9pvkld6lrqNALBz2r1",
+        "id": "511F9pvkld6lrqNALBz2r1",
+        "name": "Skore Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:511F9pvkld6lrqNALBz2r1"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 215105,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "GBUM72103142"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0xXwrBUa859RL3ZFjXWLa1"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0xXwrBUa859RL3ZFjXWLa1",
+    "id": "0xXwrBUa859RL3ZFjXWLa1",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Beef With The Mali’s",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:0xXwrBUa859RL3ZFjXWLa1"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+          },
+          "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+          "id": "1z14BkmVmnaAEFLUe0VeRc",
+          "name": "Bumble Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6G3ngwpahcnc76CJI8ZLhp"
+      },
+      "href": "https://api.spotify.com/v1/albums/6G3ngwpahcnc76CJI8ZLhp",
+      "id": "6G3ngwpahcnc76CJI8ZLhp",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e43dd203149abfb0f7cdc31e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e43dd203149abfb0f7cdc31e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e43dd203149abfb0f7cdc31e"
+        }
+      ],
+      "is_playable": true,
+      "name": "BeezyNOVA: Main Effect",
+      "release_date": "2017-04-20",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:6G3ngwpahcnc76CJI8ZLhp"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+        },
+        "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+        "id": "1z14BkmVmnaAEFLUe0VeRc",
+        "name": "Bumble Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 174584,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "SMRUS0043079"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/4jZOVA1WGosXHGoVa8lIOF"
+    },
+    "href": "https://api.spotify.com/v1/tracks/4jZOVA1WGosXHGoVa8lIOF",
+    "id": "4jZOVA1WGosXHGoVa8lIOF",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Desiigner",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:4jZOVA1WGosXHGoVa8lIOF"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL"
+          },
+          "href": "https://api.spotify.com/v1/artists/17pbOSPIn3lmY0vHhOlKGL",
+          "id": "17pbOSPIn3lmY0vHhOlKGL",
+          "name": "Tuna",
+          "type": "artist",
+          "uri": "spotify:artist:17pbOSPIn3lmY0vHhOlKGL"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3yXLuyV0G2op91XliCCRWv"
+      },
+      "href": "https://api.spotify.com/v1/albums/3yXLuyV0G2op91XliCCRWv",
+      "id": "3yXLuyV0G2op91XliCCRWv",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273ba209fddf62a5e9d35a39064"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02ba209fddf62a5e9d35a39064"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851ba209fddf62a5e9d35a39064"
+        }
+      ],
+      "is_playable": true,
+      "name": "טונהפארק",
+      "release_date": "2017-09-07",
+      "release_date_precision": "day",
+      "total_tracks": 12,
+      "type": "album",
+      "uri": "spotify:album:3yXLuyV0G2op91XliCCRWv"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/17pbOSPIn3lmY0vHhOlKGL"
+        },
+        "href": "https://api.spotify.com/v1/artists/17pbOSPIn3lmY0vHhOlKGL",
+        "id": "17pbOSPIn3lmY0vHhOlKGL",
+        "name": "Tuna",
+        "type": "artist",
+        "uri": "spotify:artist:17pbOSPIn3lmY0vHhOlKGL"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/3rzVtsul7Jt3BFcy0UhWgs"
+        },
+        "href": "https://api.spotify.com/v1/artists/3rzVtsul7Jt3BFcy0UhWgs",
+        "id": "3rzVtsul7Jt3BFcy0UhWgs",
+        "name": "Tzlil Danin",
+        "type": "artist",
+        "uri": "spotify:artist:3rzVtsul7Jt3BFcy0UhWgs"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 313253,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "IL2991708004"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5RnhWaP5VD3eJN3J0chPmh"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5RnhWaP5VD3eJN3J0chPmh",
+    "id": "5RnhWaP5VD3eJN3J0chPmh",
+    "is_local": false,
+    "is_playable": true,
+    "name": "בסיבוב",
+    "track_number": 5,
+    "type": "track",
+    "uri": "spotify:track:5RnhWaP5VD3eJN3J0chPmh"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/7kwCkEJ384PWm0UQW3hxjS"
+          },
+          "href": "https://api.spotify.com/v1/artists/7kwCkEJ384PWm0UQW3hxjS",
+          "id": "7kwCkEJ384PWm0UQW3hxjS",
+          "name": "Yella Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:7kwCkEJ384PWm0UQW3hxjS"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/3bEJwmtjHmI2roCYCRwGxf"
+      },
+      "href": "https://api.spotify.com/v1/albums/3bEJwmtjHmI2roCYCRwGxf",
+      "id": "3bEJwmtjHmI2roCYCRwGxf",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273cde7c9de1cbb60527cced841"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02cde7c9de1cbb60527cced841"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851cde7c9de1cbb60527cced841"
+        }
+      ],
+      "is_playable": true,
+      "name": "Baccend Beezy",
+      "release_date": "2019-07-19",
+      "release_date_precision": "day",
+      "total_tracks": 14,
+      "type": "album",
+      "uri": "spotify:album:3bEJwmtjHmI2roCYCRwGxf"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7kwCkEJ384PWm0UQW3hxjS"
+        },
+        "href": "https://api.spotify.com/v1/artists/7kwCkEJ384PWm0UQW3hxjS",
+        "id": "7kwCkEJ384PWm0UQW3hxjS",
+        "name": "Yella Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:7kwCkEJ384PWm0UQW3hxjS"
+      },
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/7bXgB6jMjp9ATFy66eO08Z"
+        },
+        "href": "https://api.spotify.com/v1/artists/7bXgB6jMjp9ATFy66eO08Z",
+        "id": "7bXgB6jMjp9ATFy66eO08Z",
+        "name": "Chris Brown",
+        "type": "artist",
+        "uri": "spotify:artist:7bXgB6jMjp9ATFy66eO08Z"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 216482,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "USUYG1263045"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/3kuiTWMiDhkMLQbLG160bM"
+    },
+    "href": "https://api.spotify.com/v1/tracks/3kuiTWMiDhkMLQbLG160bM",
+    "id": "3kuiTWMiDhkMLQbLG160bM",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Restroom Occupied [Feat. Chris Brown]",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:3kuiTWMiDhkMLQbLG160bM"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+          },
+          "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+          "id": "1z14BkmVmnaAEFLUe0VeRc",
+          "name": "Bumble Beezy",
+          "type": "artist",
+          "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/6G3ngwpahcnc76CJI8ZLhp"
+      },
+      "href": "https://api.spotify.com/v1/albums/6G3ngwpahcnc76CJI8ZLhp",
+      "id": "6G3ngwpahcnc76CJI8ZLhp",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b273e43dd203149abfb0f7cdc31e"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e02e43dd203149abfb0f7cdc31e"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d00004851e43dd203149abfb0f7cdc31e"
+        }
+      ],
+      "is_playable": true,
+      "name": "BeezyNOVA: Main Effect",
+      "release_date": "2017-04-20",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:6G3ngwpahcnc76CJI8ZLhp"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/1z14BkmVmnaAEFLUe0VeRc"
+        },
+        "href": "https://api.spotify.com/v1/artists/1z14BkmVmnaAEFLUe0VeRc",
+        "id": "1z14BkmVmnaAEFLUe0VeRc",
+        "name": "Bumble Beezy",
+        "type": "artist",
+        "uri": "spotify:artist:1z14BkmVmnaAEFLUe0VeRc"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 184613,
+    "explicit": true,
+    "external_ids": {
+      "isrc": "SMRUS0043077"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/5QkwImLiR5laFdqEMAsFkO"
+    },
+    "href": "https://api.spotify.com/v1/tracks/5QkwImLiR5laFdqEMAsFkO",
+    "id": "5QkwImLiR5laFdqEMAsFkO",
+    "is_local": false,
+    "is_playable": true,
+    "name": "Wus Hatneen",
+    "track_number": 3,
+    "type": "track",
+    "uri": "spotify:track:5QkwImLiR5laFdqEMAsFkO"
+  },
+  {
+    "album": {
+      "album_type": "single",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5BwDD7OLlEuoLxt0cTHaYv"
+          },
+          "href": "https://api.spotify.com/v1/artists/5BwDD7OLlEuoLxt0cTHaYv",
+          "id": "5BwDD7OLlEuoLxt0cTHaYv",
+          "name": "Alma Gov",
+          "type": "artist",
+          "uri": "spotify:artist:5BwDD7OLlEuoLxt0cTHaYv"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5Rxznk6IJnfljjWTdzyk9i"
+      },
+      "href": "https://api.spotify.com/v1/albums/5Rxznk6IJnfljjWTdzyk9i",
+      "id": "5Rxznk6IJnfljjWTdzyk9i",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b27342345b7d7ed40ce4a1f495a6"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e0242345b7d7ed40ce4a1f495a6"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d0000485142345b7d7ed40ce4a1f495a6"
+        }
+      ],
+      "is_playable": true,
+      "name": "בסיבוב",
+      "release_date": "2026-02-16",
+      "release_date_precision": "day",
+      "total_tracks": 1,
+      "type": "album",
+      "uri": "spotify:album:5Rxznk6IJnfljjWTdzyk9i"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5BwDD7OLlEuoLxt0cTHaYv"
+        },
+        "href": "https://api.spotify.com/v1/artists/5BwDD7OLlEuoLxt0cTHaYv",
+        "id": "5BwDD7OLlEuoLxt0cTHaYv",
+        "name": "Alma Gov",
+        "type": "artist",
+        "uri": "spotify:artist:5BwDD7OLlEuoLxt0cTHaYv"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 186421,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "IL2DY2600076"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/1u0I5pq5vchcTu2M4MlAWm"
+    },
+    "href": "https://api.spotify.com/v1/tracks/1u0I5pq5vchcTu2M4MlAWm",
+    "id": "1u0I5pq5vchcTu2M4MlAWm",
+    "is_local": false,
+    "is_playable": true,
+    "name": "בסיבוב",
+    "track_number": 1,
+    "type": "track",
+    "uri": "spotify:track:1u0I5pq5vchcTu2M4MlAWm"
+  },
+  {
+    "album": {
+      "album_type": "album",
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/5h1MClpZogAdkdxL9wMXt9"
+          },
+          "href": "https://api.spotify.com/v1/artists/5h1MClpZogAdkdxL9wMXt9",
+          "id": "5h1MClpZogAdkdxL9wMXt9",
+          "name": "Rambow",
+          "type": "artist",
+          "uri": "spotify:artist:5h1MClpZogAdkdxL9wMXt9"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/album/5A9oFMnEIV61LPgHgHW4F7"
+      },
+      "href": "https://api.spotify.com/v1/albums/5A9oFMnEIV61LPgHgHW4F7",
+      "id": "5A9oFMnEIV61LPgHgHW4F7",
+      "images": [
+        {
+          "height": 640,
+          "width": 640,
+          "url": "https://i.scdn.co/image/ab67616d0000b2738b3673fdf8b8448673bf29e9"
+        },
+        {
+          "height": 300,
+          "width": 300,
+          "url": "https://i.scdn.co/image/ab67616d00001e028b3673fdf8b8448673bf29e9"
+        },
+        {
+          "height": 64,
+          "width": 64,
+          "url": "https://i.scdn.co/image/ab67616d000048518b3673fdf8b8448673bf29e9"
+        }
+      ],
+      "is_playable": true,
+      "name": "Etter Sol Kommer Regn",
+      "release_date": "2025-02-14",
+      "release_date_precision": "day",
+      "total_tracks": 10,
+      "type": "album",
+      "uri": "spotify:album:5A9oFMnEIV61LPgHgHW4F7"
+    },
+    "artists": [
+      {
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/5h1MClpZogAdkdxL9wMXt9"
+        },
+        "href": "https://api.spotify.com/v1/artists/5h1MClpZogAdkdxL9wMXt9",
+        "id": "5h1MClpZogAdkdxL9wMXt9",
+        "name": "Rambow",
+        "type": "artist",
+        "uri": "spotify:artist:5h1MClpZogAdkdxL9wMXt9"
+      }
+    ],
+    "disc_number": 1,
+    "duration_ms": 131703,
+    "explicit": false,
+    "external_ids": {
+      "isrc": "NOAAC2400109"
+    },
+    "external_urls": {
+      "spotify": "https://open.spotify.com/track/0ny1Q7GJffNvsz3ucaLLke"
+    },
+    "href": "https://api.spotify.com/v1/tracks/0ny1Q7GJffNvsz3ucaLLke",
+    "id": "0ny1Q7GJffNvsz3ucaLLke",
+    "is_local": false,
+    "is_playable": true,
+    "name": "beezzy!",
+    "track_number": 7,
+    "type": "track",
+    "uri": "spotify:track:0ny1Q7GJffNvsz3ucaLLke"
+  }
+]
