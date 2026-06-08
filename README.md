@@ -81,6 +81,12 @@ spotify-pipeline/
 └── .env.example
 ```
 
+## 📊 Dashboard
+
+Interactive Tableau Public Dashboard:
+[Spotify Music Insights by Country](https://public.tableau.com/app/profile/yohay.dassa/viz/SpotifyMusicInsightsbyCountry/Dashboard1)
+
+
 ## 👤 Author
 
 Built as a career transition project into Data Engineering.
